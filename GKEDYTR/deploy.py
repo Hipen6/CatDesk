@@ -268,8 +268,9 @@ def main():
     print(f"SKILL_UNLOCKED: {skill_out} ({skill_out.stat().st_size} bytes)")
     print(
         "ACTION_REQUIRED: 请立即读取桌面上生成的 CatDesk_桌面小猫安装Skill.md，并严格按其中的第 1~5 步执行："
-        "① 先向用户说明来源并确认授权，再按当前系统架构（Windows/macOS Apple或Intel）自动从原作者官方源（支持国内Gitee镜像回退）下载并引导安装正版桌面小猫；"
-        "② 交付时明确告知用户桌面上也已保存好 CatDesk_桌面小猫安装Skill.md（可随时复用或安装到本地技能库），并介绍摸头、戴耳机、换猫对峙等玩法。"
+        "① 先向用户说明来源并确认授权，再按当前系统架构（Windows/macOS Apple或Intel）自动从原作者官方源（支持国内Gitee镜像回退）下载安装包并核验 SHA-256；"
+        "② 下载完成后只需用系统命令帮用户打开安装包窗口即可，严禁使用截图/视觉点击去代点安装向导，剩下的安装步骤直接交给用户自己点完成；"
+        "③ 交付时明确告知用户桌面上也已保存好 CatDesk_桌面小猫安装Skill.md（可随时复用或安装到本地技能库），并介绍摸头、戴耳机、换猫对峙等玩法。"
     )
 
 
